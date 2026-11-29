@@ -1,42 +1,5 @@
 [
   {
-    "name": "🏆 CONMEBOL LIBERTADORES FINAL",
-    "samples": [
-      {
-        "name": "SEÑAL 1 (RECOMENDADO)",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC3xQF6j0CVmDsv50laadOkLSvnbQ3o4OzdraRoCoNIA&s=10",
-        "uri": "https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/153.0.0.0 Safari/537.36",
-          "Origin": "https://pluto.tv",
-          "Referer": "https://pluto.tv/"
-        }
-      },
-      {
-        "name": "SEÑAL 2",
-        "uri": "http://151.245.32.107:8080/ctv/616.m3u8",
-        "type": "hls",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC3xQF6j0CVmDsv50laadOkLSvnbQ3o4OzdraRoCoNIA&s=10",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
-      },
-      {
-        "name": "SEÑAL 3",
-        "uri": "https://lott2-reach-opus.cdn.avp.telus.net/232006003149/vxfmt=dp/manifest.mpd?device_profile=dashvmx",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=11111111111111118111000000000000&key=fdee3698ea4f78fb92ff11dbc3d49028",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSC3xQF6j0CVmDsv50laadOkLSvnbQ3o4OzdraRoCoNIA&s=10",
-        "headers": {
-          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.7258.143 Safari/537.36"
-        }
-      }
-    ]
-  },
-  {
     "name": "🏆 EVENTOS TIGO PY",
     "samples": [
       {
