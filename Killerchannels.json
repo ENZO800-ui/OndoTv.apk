@@ -2030,7 +2030,7 @@
       },
       {
         "name": "PLUTO.TV BOB ESPONJA",
-        "uri": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
+        "uri": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10"
       },
       {
@@ -2056,6 +2056,36 @@
         }
       },
       {
+        "name": "HEY ARNOLD!",
+        "uri": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
+        "icono": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "AVATAR: LA LEYENDA DE AANG",
+        "uri": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
+        "icono": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "CSI",
+        "uri": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8",
+        "icono": "https://images.pluto.tv/channels/604928d54a4f730007ff76bc/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "CSI HD",
+        "uri": "https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8",
+        "icono": "https://images.pluto.tv/channels/604928d54a4f730007ff76bc/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "CSI MIAMI",
+        "uri": "https://jmp2.uk/plu-632b5950b515b000079e6b81.m3u8",
+        "icono": "https://images.pluto.tv/channels/63eb9255c111bc0008fe6ec4/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "CSI NEW YORK",
+        "uri": "https://jmp2.uk/plu-632b606e12a67b0007c9e371.m3u8",
+        "icono": "https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
         "name": "DRAGON BALL SUPER",
         "uri": "http://151.245.32.107:8080/ctv/305.m3u8",
         "type": "hls",
@@ -2078,6 +2108,45 @@
           "X-Did": "3db485a932e81c10",
           "User-Agent": "Magma Player/10"
         }
+      },
+      {
+        "name": "DRAGON BALL GT",
+        "uri": "http://151.245.32.107:8080/ctv/303.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonballgt.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "DRAGON BALL",
+        "uri": "http://151.245.32.107:8080/ctv/301.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonball.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "LOS ASESINATOS DE MIDSOMER",
+        "uri": "https://jmp2.uk/plu-6764203df433320008836bc6.m3u8",
+        "icono": "https://images.pluto.tv/channels/6764203df433320008836bc6/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "LOS ARCHIVOS DEL FBI",
+        "uri": "https://jmp2.uk/plu-5f1acbed25948a0007ffbe65.m3u8",
+        "icono": "https://images.pluto.tv/channels/5f1acbed25948a0007ffbe65/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "KENAN & KEL",
+        "uri": "https://jmp2.uk/plu-5fcea93ffcf94500071c4b2f.m3u8",
+        "icono": "https://images.pluto.tv/channels/5fcea93ffcf94500071c4b2f/colorLogoPNG.png?format=webp&trim=true"
       },
       {
         "name": "ICARLY",
