@@ -2002,6 +2002,91 @@
     ]
   },
   {
+    "name": "👶 CANALES 24/7",
+    "samples": [
+      {
+        "name": "MALCOM EN EL MEDIO",
+        "uri": "http://151.245.32.107:8080/ctv/641.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/malcolm.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "BOB ESPONJA",
+        "uri": "http://151.245.32.107:8080/ctv/96.m3u8",
+        "type": "hls",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "PLUTO.TV BOB ESPONJA",
+        "uri": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10"
+      },
+      {
+        "name": "LAS TORTUGAS NINJA",
+        "uri": "https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8",
+        "icono": "https://images.pluto.tv/channels/63dd5d7a4e83e700088fbca8/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "EL CHAVO",
+        "uri": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8",
+        "icono": "https://gia.tv/streams/pptv/211465.png"
+      },
+      {
+        "name": "LOS SIMPSOM",
+        "uri": "http://151.245.32.107:8080/ctv/635.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "DRAGON BALL SUPER",
+        "uri": "http://151.245.32.107:8080/ctv/305.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "DRAGON BALL Z",
+        "uri": "http://151.245.32.107:8080/ctv/307.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/dragonballz.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "ICARLY",
+        "uri": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8",
+        "icono": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png?format=webp&trim=true"
+      }
+    ]
+  },
+  {
     "name": "🎵 STINGRAY PACK",
     "samples": [
       {
