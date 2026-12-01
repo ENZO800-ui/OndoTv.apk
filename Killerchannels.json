@@ -2086,6 +2086,26 @@
         "icono": "https://images.pluto.tv/channels/632b606e12a67b0007c9e371/colorLogoPNG.png?format=webp&trim=true"
       },
       {
+        "name": "NCIS",
+        "uri": "https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8",
+        "icono": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "NUM3ROS",
+        "uri": "https://jmp2.uk/plu-67f960680072d6b187a0682e.m3u8",
+        "icono": "https://images.pluto.tv/channels/67f960680072d6b187a0682e/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "POKEMON",
+        "uri": "https://jmp2.uk/plu-6870072ca9d5c45c3e9466f1.m3u8",
+        "icono": "https://images.pluto.tv/channels/6870072ca9d5c45c3e9466f1/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "HUNTER X HUNTER",
+        "uri": "https://jmp2.uk/plu-65d916a2f7f0af0008b6540d.m3u8",
+        "icono": "https://images.pluto.tv/channels/65d916a2f7f0af0008b6540d/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
         "name": "DRAGON BALL SUPER",
         "uri": "http://151.245.32.107:8080/ctv/305.m3u8",
         "type": "hls",
@@ -2137,6 +2157,56 @@
         "name": "LOS ASESINATOS DE MIDSOMER",
         "uri": "https://jmp2.uk/plu-6764203df433320008836bc6.m3u8",
         "icono": "https://images.pluto.tv/channels/6764203df433320008836bc6/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "DEATH NOTE",
+        "uri": "https://jmp2.uk/plu-626c2ed933a2890007e91422.m3u8",
+        "icono": "https://images.pluto.tv/channels/626c2ed933a2890007e91422/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "YU-GI-OH!",
+        "uri": "https://jmp2.uk/plu-5fceaab478f2af00080ff51f.m3u8",
+        "icono": "https://i.imgur.com/Tl6aW2u.png"
+      },
+      {
+        "name": "NARUTO",
+        "uri": "https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8",
+        "icono": "https://i.imgur.com/M8X3Kvc.png"
+      },
+      {
+        "name": "NARUTO SHIPPUDEN",
+        "uri": "https://jmp2.uk/plu-64c92fea3c3344000869e8a9.m3u8",
+        "icono": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "BORUTO",
+        "uri": "https://jmp2.uk/plu-656f37f257fe4a000884dfee.m3u8",
+        "icono": "https://images.pluto.tv/channels/656f37f257fe4a000884dfee/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "JOJO´S",
+        "uri": "https://jmp2.uk/plu-66c790f780a0af0008583aa4.m3u8",
+        "icono": "https://images.pluto.tv/channels/66c790f780a0af0008583aa4/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "CAPTAIN TSUBASA",
+        "uri": "https://jmp2.uk/plu-64666345f3f5b1000882bfb4.m3u8",
+        "icono": "https://images.pluto.tv/channels/64666345f3f5b1000882bfb4/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "INUYASHA",
+        "uri": "https://jmp2.uk/plu-66b26665d512590008c507b7.m3u8",
+        "icono": "https://images.pluto.tv/channels/66b26665d512590008c507b7/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "ONE PIECE",
+        "uri": "https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8",
+        "icono": "https://images.pluto.tv/channels/5ff4b9ccf938f8000779eb99/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "TOKUSATO",
+        "uri": "https://jmp2.uk/plu-5ff608e60e2996000768c366.m3u8",
+        "icono": "https://images.pluto.tv/channels/5ff608e60e2996000768c366/colorLogoPNG.png?format=webp&trim=true"
       },
       {
         "name": "LOS ARCHIVOS DEL FBI",
