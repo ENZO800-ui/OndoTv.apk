@@ -40,8 +40,13 @@
       },
       {
         "name": "EVENTOS TIGO",
-        "uri": "https://stmv3.voxtvhd.com.br/toptop/toptop/playlist.m3u8",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png"
+        "uri": "https://archive.org/download/lance-/%26%25%26%26%25%25%26%26%25/https.cdn-flow-balancer.app.flow.com.artok_.eyJleHAiOiIxNzgxNTc1NTM3Iiwic2lwIjoiMTg2LjE1OC4yMDAuMTY1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL0VTUE4yX1BZL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9_lance1.m3u8",
+        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+          }
       },
       {
         "name": "EVENTOS PY",
@@ -2018,20 +2023,20 @@
       },
       {
         "name": "BOB ESPONJA",
-        "uri": "http://151.245.32.107:8080/ctv/96.m3u8",
+        "uri": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10"
+      },
+      {
+        "name": "PEPPA",
+        "uri": "http://151.245.32.107:8080/ctv/760.m3u8",
         "type": "hls",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10",
+        "icono": "http://i.tvcluboficial.com/peppapig.png",
         "headers": {
           "X-App": "ps",
           "X-Version": "10/1.0.9",
           "X-Did": "3db485a932e81c10",
           "User-Agent": "Magma Player/10"
         }
-      },
-      {
-        "name": "PLUTO.TV BOB ESPONJA",
-        "uri": "https://jmp2.uk/plu-6254598f5083f800076d8563.m3u8",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyrKuLVxiQOTQ6XwDLjfvbrC8UoHQIYZk3k0lb0I55vA&s=10"
       },
       {
         "name": "LAS TORTUGAS NINJA",
@@ -2044,10 +2049,154 @@
         "icono": "https://gia.tv/streams/pptv/211465.png"
       },
       {
+        "name": "EL CHAPULIN",
+        "uri": "http://151.245.32.107:8080/ctv/152.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/chapulincolorado.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "CHESPIRITO",
+        "uri": "http://151.245.32.107:8080/ctv/153.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/chespirito.jpg",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "ALF",
+        "uri": "http://151.245.32.107:8080/ctv/28.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/alf.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
         "name": "LOS SIMPSOM",
         "uri": "http://151.245.32.107:8080/ctv/635.m3u8",
         "type": "hls",
         "icono": "http://i.tvcluboficial.com/lossimpsons.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "FRIENDS",
+        "uri": "http://151.245.32.107:8080/ctv/470.m3u8",
+        "type": "hls",
+        "icono": "https://i.pinimg.com/1200x/7b/69/07/7b6907a58833311196f0b2e869b3265d.jpg",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "TOM & JERRY",
+        "uri": "http://151.245.32.107:8080/ctv/940.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/tomyjerry.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "LOONEY TUNES CARTOONS",
+        "uri": "http://151.245.32.107:8080/ctv/618.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/looneytunes.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "LA PANTERA ROSA",
+        "uri": "http://151.245.32.107:8080/ctv/597.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/lapanterarosa.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "SUPER CAMPEONES",
+        "uri": "http://151.245.32.107:8080/ctv/850.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/supercampeones.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "THE BIG BAN THEORY",
+        "uri": "http://151.245.32.107:8080/ctv/899.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/thebigbangtheory.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "SCOOBY",
+        "uri": "http://151.245.32.107:8080/ctv/804.m3u8",
+        "type": "hls",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfDJwFMkA8OtKsOEIvXzg9twcZ8OQDuOmG7YbaW75VUHEN2GN9pg&s&ec=122332351",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "LOS 3 CHIFLADOS",
+        "uri": "http://151.245.32.107:8080/ctv/619.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/los3chiflados.png",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "CABALLEROS DEL ZODIACO",
+        "uri": "http://151.245.32.107:8080/ctv/100.m3u8",
+        "type": "hls",
+        "icono": "http://i.tvcluboficial.com/caballeroszodiaco.png",
         "headers": {
           "X-App": "ps",
           "X-Version": "10/1.0.9",
