@@ -41,6 +41,7 @@
       {
         "name": "EVENTOS TIGO",
         "uri": "http://45.177.206.26:9000/live/canal17.flv",
+        "type": "hls",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
           "headers": {
             "Origin": "https://www.tigosports.com.py",
