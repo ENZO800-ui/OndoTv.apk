@@ -40,7 +40,7 @@
       },
       {
         "name": "EVENTOS TIGO",
-        "uri": "https://archive.org/download/lance-/%26%25%26%26%25%25%26%26%25/https.cdn-flow-balancer.app.flow.com.artok_.eyJleHAiOiIxNzgxNTc1NTM3Iiwic2lwIjoiMTg2LjE1OC4yMDAuMTY1IiwicGF0aCI6Ii9saXZlL2M0ZWRzL0VTUE4yX1BZL1NBX0xpdmVfZGFzaF9lbmMvIiwic2Vzc2lvbl9_lance1.m3u8",
+        "uri": "http://45.177.206.26:9000/live/canal17.flv",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
           "headers": {
             "Origin": "https://www.tigosports.com.py",
@@ -50,6 +50,26 @@
       },
       {
         "name": "EVENTOS TIGO 2",
+        "uri": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
+        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+          }
+      },
+      {
+        "name": "EVENTOS TIGO 3",
+        "uri": "https://183.giatvcdn.com/ssh101/ssh101/senorm3/chunks.m3u8",
+        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
+          "headers": {
+            "Origin": "https://www.tigosports.com.py",
+            "Referer": "https://www.tigosports.com.py/",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+          }
+      },
+      {
+        "name": "EVENTOS TIGO 4",
         "uri": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
           "headers": {
