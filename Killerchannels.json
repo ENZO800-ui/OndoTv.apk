@@ -3448,7 +3448,7 @@
     "samples": [
       {
         "name": "AMERICA ARG",
-        "uri": "https://cdn.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
+        "uri": "https://edge6-hr.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
         "icono": "",
         "headers": {
           "X-Flow-Origin": "Android",
@@ -3458,7 +3458,7 @@
       },
       {
         "name": "AMERICA ARG",
-        "uri": "https://cdn.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
+        "uri": "https://edge6-hr.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
         "icono": "",
         "headers": {
           "X-Flow-Origin": "Android",
