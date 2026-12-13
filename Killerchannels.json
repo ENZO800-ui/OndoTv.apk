@@ -667,6 +667,18 @@
         "uri": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
       },
       {
+        "name": "M+ LALIGA",
+        "uri": "http://151.245.32.107:8080/ctv/664.m3u8",
+        "type": "hls",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSP9h3Fh5X1JIiIU6ZTAi25Vg7-YE4t-5b6oy7YP3j1E007LHrhUAAS8Q0l&s=10",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
         "name": "M+ LIGA DE CAMPEONES",
         "uri": "http://151.245.32.107:8080/ctv/616.m3u8",
         "type": "hls",
@@ -680,10 +692,14 @@
       },
       {
         "name": "TYC SPORTS",
-        "uri": "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
+        "uri": "http://151.245.32.107:8080/ctv/974.m3u8",
+        "type": "hls",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ5Ho-kHmogi_PzgR205SUuIajQW4FAIGSO33cIcIXQ&s=10",
         "headers": {
-          "user-agent": "Mozilla/5.0 (Windows NT 11.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.166 Safari/537.36"
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
         }
       },
       {
@@ -2827,8 +2843,38 @@
       },
       {
         "name": "MTV JP",
-        "uri": "http://42.118.247.37:9394/stream/74.m3u8",
+        "uri": "http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun",
         "icono": "https://i.ibb.co/HqPNtN1/mtv.png"
+      },
+      {
+        "name": "MTV BIGGEST POP",
+        "uri": "https://jmp2.uk/plu-6047fabfce6e8e00070bcc9f.m3u8",
+        "icono": "https://images.pluto.tv/channels/6047fabfce6e8e00070bcc9f/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "MTV SPANKIN NEW",
+        "uri": "https://jmp2.uk/plu-5d14fdb8ca91eedee1633117.m3u8",
+        "icono": "https://images.pluto.tv/channels/5d14fdb8ca91eedee1633117/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "MTV FLOW LATINO",
+        "uri": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8",
+        "icono": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png?format=webp&trim=true"
+      },
+       {
+        "name": "MTV CLASSIC",
+        "uri": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8",
+        "icono": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "MTV ROCKS",
+        "uri": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8",
+        "icono": "https://images.pluto.tv/channels/66a01b52a4ee27000808ea36/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "YO! MTV",
+        "uri": "https://jmp2.uk/plu-5d14fc31252d35decbc4080b.m3u8",
+        "icono": "https://images.pluto.tv/channels/5d14fc31252d35decbc4080b/colorLogoPNG.png?format=webp&trim=true"
       },
       {
         "name": "MTV LIVE",
@@ -3228,7 +3274,7 @@
       },
       {
         "name": "TRACE LATINA",
-        "uri": "https://channels.trace.plus/Traceprod/LATINA_hd/index.m3u8",
+        "uri": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8",
         "icono": "https://i.ibb.co/M5syQ3Yq/Tracelatina2022.png"
       },
       {
@@ -3237,129 +3283,14 @@
         "icono": "https://i.ibb.co/MkQnY5kS/Trace-Brasil-logo.png"
       },
       {
-        "name": "TRACE BRASIL HD",
-        "uri": "https://channels.trace.plus/Traceprod/BRAZIL_hd/index.m3u8",
-        "icono": "https://i.ibb.co/MkQnY5kS/Trace-Brasil-logo.png"
-      },
-      {
         "name": "TRACE URBAN",
         "uri": "https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8",
         "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
       },
       {
-        "name": "TRACE URBAN AFRICA FRANCO",
-        "uri": "https://channels.trace.plus/Traceprod/URBAN_AFRIC_FR_hd/index.m3u8",
-        "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
-      },
-      {
-        "name": "TRACE URBAN Caribbean And Indian Ocean",
-        "uri": "https://channels.trace.plus/Traceprod/URBAN_DOM_hd/index.m3u8",
-        "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
-      },
-      {
-        "name": "TRACE URBAN HD",
-        "uri": "https://channels.trace.plus/Traceprod/URBAN_INTER_hd/index.m3u8",
-        "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
-      },
-      {
-        "name": "TRACE URBAN FEANCE",
-        "uri": "https://channels.trace.plus/Traceprod/URBAN_FR_hd/index.m3u8",
-        "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
-      },
-      {
-        "name": "TRACE URBAN AFRICA",
-        "uri": "https://channels.trace.plus/Traceprod/URBAN_SA_hd/index.m3u8",
-        "icono": "https://i.ibb.co/6RrTk75m/Trace-urban.png"
-      },
-      {
         "name": "TRACE UK",
-        "uri": "https://channels.trace.plus/Traceprod/UK_FAST_hd/index.m3u8",
-        "icono": "https://i.ibb.co/Q3TwBJBB/Trace-UK-Logo.png"
-      },
-      {
-        "name": "TRACE UK GB",
         "uri": "https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8",
         "icono": "https://i.ibb.co/Q3TwBJBB/Trace-UK-Logo.png"
-      },
-      {
-        "name": "TRACE CARIBBEAN",
-        "uri": "https://channels.trace.plus/Traceprod/CARIBBEAN_hd/index.m3u8",
-        "icono": "https://i.ibb.co/V0KfxSrS/Trace-Caribbean-Logo.png"
-      },
-      {
-        "name": "TRACE AFRICA",
-        "uri": "https://channels.trace.plus/Traceprod/AFRICA_FR_hd/index.m3u8",
-        "icono": "https://i.imgur.com/kPUkoS7.png"
-      },
-      {
-        "name": "TRACE AFRIKORA",
-        "uri": "https://channels.trace.plus/Traceprod/TERANGA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/CQDdnhp.png"
-      },
-      {
-        "name": "TRACE AYITI",
-        "uri": "https://channels.trace.plus/Traceprod/AYITI_hd/index.m3u8",
-        "icono": "https://i.imgur.com/KkJ6fet.png"
-      },
-      {
-        "name": "TRACE GOSPEL",
-        "uri": "https://channels.trace.plus/Traceprod/GOSPEL_FR_hd/index.m3u8",
-        "icono": "https://i.imgur.com/X0UmU3K.png"
-      },
-      {
-        "name": "TRACE GOSPEL ROA",
-        "uri": "https://channels.trace.plus/Traceprod/GOSPEL_ROA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/X0UmU3K.png"
-      },
-      {
-        "name": "TRACE GOSPEL SA",
-        "uri": "https://channels.trace.plus/Traceprod/GOSPEL_SA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/X0UmU3K.png"
-      },
-      {
-        "name": "TRACE IVOIRE",
-        "uri": "https://channels.trace.plus/Traceprod/TRACE_IVOIRE_hd/index.m3u8",
-        "icono": "https://i.imgur.com/W2l3rVx.png"
-      },
-      {
-        "name": "TRACE JAMA",
-        "uri": "https://channels.trace.plus/Traceprod/JAMA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/pthX34m.png"
-      },
-      {
-        "name": "TRACE KITOKO",
-        "uri": "https://channels.trace.plus/Traceprod/KITOKO_hd/index.m3u8",
-        "icono": "https://i.imgur.com/q6vkMrU.png"
-      },
-      {
-        "name": "TRACE MBOA",
-        "uri": "https://channels.trace.plus/Traceprod/MBOA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/cYwkCj2.png"
-      },
-      {
-        "name": "TRACE MZIKI",
-        "uri": "https://channels.trace.plus/Traceprod/MZIKI_hd/index.m3u8",
-        "icono": "https://i.imgur.com/l3X9Gg4.png"
-      },
-      {
-        "name": "TRACE NAIJA",
-        "uri": "https://channels.trace.plus/Traceprod/NAIJA_hd/index.m3u8",
-        "icono": "https://i.imgur.com/Rguekcp.png"
-      },
-      {
-        "name": "TRACE NGOMA",
-        "uri": "https://channels.trace.plus/Traceprod/AFRICA_EN_hd/index.m3u8",
-        "icono": "https://www.hypresslive.com/wp-content/uploads/2025/12/9cf0931b-5e1e-16da-515a-bd203ca3c928-1536x1074.png"
-      },
-      {
-        "name": "TRACE TOCA",
-        "uri": "https://channels.trace.plus/Traceprod/TOCA_hd/index.m3u8",
-        "icono": "https://i.postimg.cc/Bv7dJpSR/Trace-Toca-Logo.png"
-      },
-      {
-        "name": "TRACE MUZIKA",
-        "uri": "https://channels.trace.plus/Traceprod/MUZIKA_hd/index.m3u8",
-        "icono": "https://i.postimg.cc/cJDNrZhy/Trace-Muzika-Logo.png"
       },
       {
         "name": "COOL SUMMER",
