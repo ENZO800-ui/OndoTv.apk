@@ -1904,6 +1904,18 @@
         }
       },
       {
+        "name": "NICKELODEON PLUTO TV",
+        "uri": "http://151.245.32.107:8080/ctv/736.m3u8",
+        "type": "hls",
+        "icono": "https://images.pluto.tv/channels/5ca673e0d0bd6c2689c94ce3/colorLogoPNG.png?format=webp&trim=true",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
         "name": "NICK JR.",
         "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/Nick_Jr/SA_Live_dash_enc/Nick_Jr.mpd",
         "drm_scheme": "clearkey",
@@ -1914,6 +1926,43 @@
           "Origin": "https://portal.app.flow.com.py",
           "Referer": "https://portal.app.flow.com.py/"
         }
+      },
+      {
+        "name": "NICK JR. PLUTO TV",
+        "uri": "http://151.245.32.107:8080/ctv/729.m3u8",
+        "type": "hls",
+        "icono": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png?format=webp&trim=true",
+        "headers": {
+          "X-App": "ps",
+          "X-Version": "10/1.0.9",
+          "X-Did": "3db485a932e81c10",
+          "User-Agent": "Magma Player/10"
+        }
+      },
+      {
+        "name": "NICK JR. CLUB",
+        "uri": "https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8",
+        "icono": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "NICKELODEON EN ESPAÑOL USA",
+        "uri": "https://jmp2.uk/plu-5d8d08395f39465da6fb3ec4.m3u8",
+        "icono": "https://images.pluto.tv/channels/5d8d08395f39465da6fb3ec4/colorLogoPNG.png?format=webp&trim=true"
+      },
+      {
+        "name": "TEENNICK",
+        "uri": "https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/TeenNick_logo_2023_%28outline%29.svg/1280px-TeenNick_logo_2023_%28outline%29.svg.png?format=webp&trim=true"
+      },
+      {
+        "name": "NICKTOONS",
+        "uri": "https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nicktoons_Logo_2023.svgformat=webp&trim=true"
+      },
+      {
+        "name": "NICKREWIND",
+        "uri": "https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8",
+        "icono": "https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cb83f5fb-1228-4c04-abea-651aff6f1ad4/di0vfzw-151bc8bb-beac-469e-9eb0-1b20755cb69d.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi9jYjgzZjVmYi0xMjI4LTRjMDQtYWJlYS02NTFhZmY2ZjFhZDQvZGkwdmZ6dy0xNTFiYzhiYi1iZWFjLTQ2OWUtOWViMC0xYjIwNzU1Y2I2OWQucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.tBXdHwZGyDDD9HD8GZXBTwz_d2WsaVoTXMDswWt9p10?format=webp&trim=true"
       },
       {
         "name": "BITME",
