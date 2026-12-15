@@ -327,14 +327,13 @@
     "samples": [
       {
         "name": "ESPN LPF",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/Fox_Sports_Premiun_HD/SA_Live_dash_enc_wl/Fox_Sports_Premiun_HD.mpd",
+        "uri": "https://a1a94f111d4d447388813be4b2667069.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1125/1125_ESPN_PREMIUM_ARG_DASH/manifest.mpd",
         "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=c502892e037a9f34827147b2b24e42cf&key=2531bd34bec6c0e8fa4e07aedb261ade",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=2ae69caee7faa250db2fe68fa392acbb&keyid=8b776e0e12743e03908e18c6e7facdba",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjb8xYYksAq7ZqpK1h_34Y4TtSblkFF10pnhH8_o3XPR8IqGbYwivYZU4&s=10",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "dgo/4.48.0 (Android; Android 7.1.2; Asus; ASUS_Z01QD) ExoPlayer/2.19.1",
+          "Origin": "android_mobile.directvgo.com"
         }
       },
       {
@@ -688,14 +687,12 @@
       },
       {
         "name": "TYC SPORTS",
-        "uri": "http://151.245.32.107:8080/ctv/974.m3u8",
-        "type": "hls",
+        "uri": "https://ciades.providers.com.ar/TYC/index.mpd?token=mQg3vISq5tC96WoauXiOxGvoN1UD89vM",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=9cd1be2017b886e452443bec4e37e214&keyid=dbe265d99e9a4445a4a47bcac4ddc3d8",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ5Ho-kHmogi_PzgR205SUuIajQW4FAIGSO33cIcIXQ&s=10",
         "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
+          "Referer": "https://app.boldmss.com/"
         }
       },
       {
