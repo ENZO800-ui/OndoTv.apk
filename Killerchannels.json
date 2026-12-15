@@ -1086,29 +1086,21 @@
       {
         "name": "CGTN DOCUMENTARY",
         "uri": "https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8",
-        "icono": "https://i.postimg.cc/Kc1QLqwB/cgtn-documentary.png"
+        "icono": "https://yt3.googleusercontent.com/I53k7liq3FT7AExyBPnnXR5L8I9UB88_5ZVu0K2EmF_MYzFeank6kv3_ogUht2uSdhtSdEOg=s900-c-k-c0x00ffffff-no-rj"
       },
       {
         "name": "HISTORY",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/HistoryHD/SA_Live_dash_enc/HistoryHD.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=b10e48eb0c9940015e28dfe7637b48fa&key=4df252f95de70923b736f3f659821cb7",
+        "uri": "https://cdnbarinas.tvzamora.com/history/index.m3u8",
         "icono": "https://i.ibb.co/cSf474qK/History-Logo-svg.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
           "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
         }
       },
       {
         "name": "HSTORY 2",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/History_2/SA_Live_dash_enc/History_2.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=6e08ea85cdbf5d3d2089d5e9a5349d8c&key=ccdb13d6d47775894452a0629c986b67",
+        "uri": "https://cdnbarinas.tvzamora.com/history2/index.m3u8",
         "icono": "https://www.personal.com.ar/content/dam/teco-cms-ecosystem/flow/guia-de-canales/3621.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
           "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
         }
       },
@@ -1589,6 +1581,14 @@
           "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
         }
       },
+        {
+        "name": "SONY AXN",
+        "uri": "https://streaming.onnethn.com/AXN_HD/playlist.m3u8",
+        "icono": "https://static.wikia.nocookie.net/logopedia/images/d/d2/Sony_AXN_2019.png/revision/latest?cb=20200130030949&path-prefix=es",
+        "headers": {
+          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+        }
+      },
       {
         "name": "SONY CINE",
         "uri": "https://a-cdn.klowdtv.com/live1/cine_720p/chunks.m3u8",
@@ -1922,15 +1922,9 @@
       },
       {
         "name": "NICK JR. PLUTO TV",
-        "uri": "http://151.245.32.107:8080/ctv/729.m3u8",
+        "uri": "https://cdnbarinas.tvzamora.com/nickjr/index.m3u8",
         "type": "hls",
-        "icono": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png?format=webp&trim=true",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "icono": "https://images.pluto.tv/channels/62bdb75c3afd1200079146a6/colorLogoPNG.png?format=webp&trim=true"
       },
       {
         "name": "NICK JR. CLUB",
