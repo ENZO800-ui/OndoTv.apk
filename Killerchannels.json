@@ -112,13 +112,9 @@
         "icono": "https://i.imgur.com/6lVrFvb.png"
       },
       {
-        "name": "MONUMENTAL 1080 AM",
-        "uri": "https://rds3gen.desdeparaguay.net/monumentaltv/monumentaltv_med/playlist.m3u8?admin=tvaccion",
-        "icono": "https://i.imgur.com/kEcOYML.png"
-      },
-      {
         "name": "NPY",
-        "uri": "https://rds3tf.desdeparaguay.net/npy/npy_int_alta/playlist.m3u8?admin=tvaccion",
+        "uri": "https://tv.mitvparaguay.com/hls?type=hls&id=npy",
+        "type": "hls",
         "icono": "https://i.ibb.co/sgRZXh9/NPY-Noticias-Paraguay.png"
       },
       {
