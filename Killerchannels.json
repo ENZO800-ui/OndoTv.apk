@@ -96,14 +96,10 @@
     "samples": [
       {
         "name": "SNT",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c4eds/SNT_C4/SA_Live_dash_enc/SNT_C4.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=a64f7643405eb504a6634036a96705e3&key=e8c404746c8622774e35eba67fcc8623",
+        "uri": "https://d1vvmx3cm628xj.cloudfront.net/index.m3u8",
         "icono": "https://cdn.bo.flow.com.ar/images/content/60/40/HkPBMLO5--5ekxoYmuRCVg?tags=CH_LOGO",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
         }
       },
       {
@@ -112,9 +108,13 @@
         "icono": "https://i.imgur.com/6lVrFvb.png"
       },
       {
+        "name": "MONUMENTAL TV",
+        "uri": "https://www.desdepylabs.com/External/monumentaltv/monumentaltv",
+        "icono": "https://grupovierci.brightspotcdn.com/dims4/default/0cc9eb0/2147483647/strip/true/crop/950x590+0+0/resize/400x248!/quality/90/?url=https%3A%2F%2Fk2-prod-grupo-vierci.s3.us-east-1.amazonaws.com%2Fbrightspot%2F2c%2Fa5%2F7bfdcd054efeb775c920a20f44c4%2Flogo-monu-fondo-claro.png"
+      },
+      {
         "name": "NPY",
-        "uri": "https://tv.mitvparaguay.com/hls?type=hls&id=npy",
-        "type": "hls",
+        "uri": "https://www.desdepylabs.com/External/tvaccion/npy",
         "icono": "https://i.ibb.co/sgRZXh9/NPY-Noticias-Paraguay.png"
       },
       {
@@ -160,32 +160,21 @@
       },
       {
         "name": "C9N",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c5eds/C9N_C4/SA_Live_dash_enc/C9N_C4.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=ed6a4c25be366a68b9758a24900fd7fc&key=ed523316b354cd5b1b99b3f9e6a99af5",
+        "uri": "https://d2e958tgtw8afk.cloudfront.net/index.m3u8",
         "icono": "https://i.postimg.cc/YCrvYC8K/c9n.png",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
         }
       },
       {
         "name": "GEN",
-        "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1847.m3u8",
+        "uri": "https://gentv.desdepylabs.com/External/gentv",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpW0nrQmGCRDxjlu3vedbv8JTwSvinBoemAZYpTIOMKQ&s=10"
       },
       {
         "name": "POPU TV",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/Universo/SA_Live_dash_enc/Universo.mpd",
-        "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=ff2c94143de42e334c7ee3e081224ee4&key=558c45cc6a1c9aa0b3ea99895196c6e4",
-        "icono": "https://www.popular.com.py/wp-content/themes/popu/assets/img/popu-tv.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
-        }
+        "uri": "https://gentv.desdepylabs.com/External/heinetwork/universotv",
+        "icono": "https://www.popular.com.py/wp-content/themes/popu/assets/img/popu-tv.png"
       },
       {
         "name": "LA TELE",
@@ -3310,12 +3299,12 @@
       },
       {
         "name": "TRACE LATINA",
-        "uri": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinait-samsungit/playlist.m3u8",
+        "uri": "https://amg01131-tracetv-tracelatina-glewed-vtnk7.amagi.tv/playlist.m3u8",
         "icono": "https://i.ibb.co/M5syQ3Yq/Tracelatina2022.png"
       },
       {
         "name": "TRACE BRASIL",
-        "uri": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-samsungbr/playlist.m3u8",
+        "uri": "https://amg00520-tcl-tracebrazuca-tcl-u9wpp.amagi.tv/playlist.m3u8",
         "icono": "https://i.ibb.co/MkQnY5kS/Trace-Brasil-logo.png"
       },
       {
