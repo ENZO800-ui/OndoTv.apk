@@ -104,7 +104,7 @@
       },
       {
         "name": "TELEFUTURO",
-        "uri": "https://copacotf.desdeparaguay.net/telefuturo/telefuturo_py_alta/playlist.m3u8?admin=tvaccion",
+        "uri": "https://www.desdepylabs.com/External/tvaccion/telefuturo",
         "icono": "https://i.imgur.com/6lVrFvb.png"
       },
       {
@@ -178,7 +178,7 @@
       },
       {
         "name": "LA TELE",
-        "uri": "https://copacotf.desdeparaguay.net/latele/latele_py_alta/playlist.m3u8?admin=tvaccion",
+        "uri": "https://www.desdepylabs.com/External/tvaccion/latele",
         "icono": "https://i.ibb.co/Zg861M4/latele.png"
       },
       {
@@ -205,11 +205,6 @@
         "icono": "https://i.ibb.co/ZpPpv9tJ/a24-py.png"
       },
       {
-        "name": "HEI",
-        "uri": "https://copacogen.desdeparaguay.net/heitv/heitv_py_alta/playlist.m3u8?admin=nacion",
-        "icono": "https://i.imgur.com/oMHiGRN.png"
-      },
-      {
         "name": "EDUCANAL",
         "uri": "https://cloudtv.streaming.com.py/educanalpy/educanalpy/playlist.m3u8",
         "icono": "https://i.imgur.com/857OkFf.png"
@@ -226,12 +221,12 @@
       },
       {
         "name": "E40",
-        "uri": "https://rds3tf.desdeparaguay.net/e40tv/e40tv_py_alta/playlist.m3u8?admin=tvaccion",
+        "uri": "https://www.desdepylabs.com/External/tvaccion/e40tv",
         "icono": "https://i.ibb.co/jz9XkvP/e40.png"
       },
       {
         "name": "RADIO FARRA",
-        "uri": "https://stream.farra.com.py/live/farra.m3u8",
+        "uri": "http://159.203.148.226/live/farra.m3u8",
         "icono": "https://i.ibb.co/99DzY4J/farra-play.png"
       },
       {
@@ -3403,8 +3398,8 @@
     "name": "PRUEBA",
     "samples": [
       {
-        "name": "monumental tv",
-        "uri": "https://www.desdepylabs.com/External/monumentaltv/monumentaltv",
+        "name": "tn",
+        "uri": "https://youtube.com/todonoticias",
         "icono": ""
       },
       {
