@@ -544,7 +544,7 @@
       {
         "name": "PREMIER LEAGUE",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "drm_scheme": "clearkey"        
+        "drm_scheme": "clearkey",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=788284538616a73b56214e90196a6e0f&keyid=1106fb025da5b31657618344099c6c14",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0I7vxobCoD23BSLE_M50iYKYci3yK1x2NYeAQx83SA&s=10",
         "headers": {
@@ -579,7 +579,7 @@
       {
         "name": "BUNDESLIGA",
         "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-        "drm_scheme": "clearkey"        
+        "drm_scheme": "clearkey",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=dfe35a85f9ba6326a2f9f8514bac99b8&keyid=28c270de72ed2ffab8b477c2f3d35c61",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVHE70lx0pUoPgmvTvp49xXgiJl0eiLKnTclYCKNA7w&s",
         "headers": {
@@ -996,77 +996,77 @@
         "drm_scheme": "clearkey"
       },
       {
-       "name": "PREMIERE 2",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=f69c8d4624fddff4ca89bd0b31bdc4a7&keyid=9dc40460c93087aea84d6315f08ecb64",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 2",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=f69c8d4624fddff4ca89bd0b31bdc4a7&keyid=9dc40460c93087aea84d6315f08ecb64",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 3",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=4942eebd598b5727c5cc484cc62b52e8&keyid=d23f7433798a652a7d4f6791d9e1036c",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 3",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=4942eebd598b5727c5cc484cc62b52e8&keyid=d23f7433798a652a7d4f6791d9e1036c",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 4",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=58709c714320bb862dbd07270df81c94&keyid=e23365c2ad97870c871712b73f0d6195",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 4",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=58709c714320bb862dbd07270df81c94&keyid=e23365c2ad97870c871712b73f0d6195",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 5",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=d1698cda3d040f9051125a61745b596b&keyid=332f62eb3cae824e98a4124da29a7d31",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 5",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=d1698cda3d040f9051125a61745b596b&keyid=332f62eb3cae824e98a4124da29a7d31",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 6",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=a8c157826dfdf1299a329b77e2ab6a1a&keyid=561baa89676c89c1d047e1852ba01c09",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 6",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=a8c157826dfdf1299a329b77e2ab6a1a&keyid=561baa89676c89c1d047e1852ba01c09",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 7",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=053d635fc90e175881bef26cd29f371e&keyid=9ee352aac7ed8ee1cb42cfdf322b1cb0",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 7",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=053d635fc90e175881bef26cd29f371e&keyid=9ee352aac7ed8ee1cb42cfdf322b1cb0",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
         }
       },
       {
-       "name": "PREMIERE 8",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=6a0efc4a82a1e087f093c3e5de3e2a3e&keyid=19fb8464136594ce0c66fe3589e88ef4",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
+        "name": "PREMIERE 8",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+        "drm_scheme": "clearkey",
+        "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=6a0efc4a82a1e087f093c3e5de3e2a3e&keyid=19fb8464136594ce0c66fe3589e88ef4",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "headers": {
           "Referer": "https://embedcanais.com/",
           "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
