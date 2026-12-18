@@ -43,41 +43,41 @@
         "uri": "http://45.177.206.26:9000/live/canal17.flv",
         "type": "hls",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-          "headers": {
-            "Origin": "https://www.tigosports.com.py",
-            "Referer": "https://www.tigosports.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-          }
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "EVENTOS TIGO 2",
         "uri": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-          "headers": {
-            "Origin": "https://www.tigosports.com.py",
-            "Referer": "https://www.tigosports.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-          }
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "EVENTOS TIGO 3",
         "uri": "https://183.giatvcdn.com/ssh101/ssh101/senorm3/chunks.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-          "headers": {
-            "Origin": "https://www.tigosports.com.py",
-            "Referer": "https://www.tigosports.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-          }
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "EVENTOS TIGO 4",
         "uri": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-          "headers": {
-            "Origin": "https://www.tigosports.com.py",
-            "Referer": "https://www.tigosports.com.py/",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-          }
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+        }
       },
       {
         "name": "EVENTOS PY",
@@ -539,57 +539,6 @@
     ]
   },
   {
-    "name": "🏆 LEAGUES CHANNELS",
-    "samples": [
-      {
-        "name": "PREMIER LEAGUE",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/qdbhkwig26/out/v1/c3a69dfec0434abea00756cd73e749ff/cenc.mpd",
-        "drm_scheme": "clearkey"        
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=788284538616a73b56214e90196a6e0f&keyid=1106fb025da5b31657618344099c6c14",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0I7vxobCoD23BSLE_M50iYKYci3yK1x2NYeAQx83SA&s=10",
-        "headers": {
-          "Referer": "https://www.primevideo.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-      },
-      {
-        "name": "PREMIER LEAGUE HD",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV0I7vxobCoD23BSLE_M50iYKYci3yK1x2NYeAQx83SA&s=10",
-        "uri": "http://151.245.32.107:8080/ctv/811.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
-      },
-      {
-        "name": "LALIGA",
-        "uri": "http://151.245.32.107:8080/ctv/664.m3u8",
-        "type": "hls",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTF56czJe80pHuCHE4Lu2GNbE90y1_4EFk09qKOwYUE9w&s=10",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
-      },
-      {
-        "name": "BUNDESLIGA",
-        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/n59gzaiyg6/out/v1/eea6111c001f40d09881242cf50a4dd8/cenc.mpd",
-        "drm_scheme": "clearkey"        
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=dfe35a85f9ba6326a2f9f8514bac99b8&keyid=28c270de72ed2ffab8b477c2f3d35c61",
-        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTVHE70lx0pUoPgmvTvp49xXgiJl0eiLKnTclYCKNA7w&s",
-        "headers": {
-          "Referer": "https://www.primevideo.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        },
-      }
-    ]
-  },
-  {
     "name": "🏆 MAS DEPORTES",
     "samples": [
       {
@@ -938,22 +887,18 @@
       },
       {
         "name": "BAND",
-        "uri": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
-        "icono": "https://i.ibb.co/WpzKSZb8/band.png",
-        "headers": {
-          "origin": "http://www.tvarapuan.com.br",
-          "Referer": "http://www.tvarapuan.com.br/"
-        }
+        "uri": "https://cdn.live.br1.jmvstream.com/w/LVW-15748/LVW15748_Yed7yzLuRC/chunklist.m3u8",
+        "icono": "https://i.ibb.co/WpzKSZb8/band.png"
       },
       {
         "name": "BAND SPORTS",
-        "uri": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
+        "uri": "http://45.162.64.114/BAND_SPORTS/index.m3u8",
         "icono": "https://i.ibb.co/WWrRh4X/Band-Sports.png"
       },
       {
         "name": "PLUTO ESPORTE",
         "uri": "https://jmp2.uk/plu-5f32d2db0af67400077f29c4.m3u8",
-        "icono": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoPNG.png?format=webp&trim=true"
+        "icono": "https://images.pluto.tv/channels/5f32d2db0af67400077f29c4/colorLogoSVG.svg"
       },
       {
         "name": "SPORTV",
@@ -994,83 +939,6 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=56b79c1782b30e6b6fc973b0e8fd4104&key=fa38aaa865a57eda7c77444697ba8ed3",
         "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
         "drm_scheme": "clearkey"
-      },
-      {
-       "name": "PREMIERE 2",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=f69c8d4624fddff4ca89bd0b31bdc4a7&keyid=9dc40460c93087aea84d6315f08ecb64",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 3",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=4942eebd598b5727c5cc484cc62b52e8&keyid=d23f7433798a652a7d4f6791d9e1036c",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 4",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=58709c714320bb862dbd07270df81c94&keyid=e23365c2ad97870c871712b73f0d6195",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 5",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=d1698cda3d040f9051125a61745b596b&keyid=332f62eb3cae824e98a4124da29a7d31",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 6",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=a8c157826dfdf1299a329b77e2ab6a1a&keyid=561baa89676c89c1d047e1852ba01c09",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 7",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=053d635fc90e175881bef26cd29f371e&keyid=9ee352aac7ed8ee1cb42cfdf322b1cb0",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
-      },
-      {
-       "name": "PREMIERE 8",
-       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash-sd/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
-       "drm_scheme": "clearkey",
-       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=6a0efc4a82a1e087f093c3e5de3e2a3e&keyid=19fb8464136594ce0c66fe3589e88ef4",
-       "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Premiere_(2017)_logo.png/960px-Premiere_(2017)_logo.png",
-        "headers": {
-          "Referer": "https://embedcanais.com/",
-          "User-Agent": "AivAndroidPlayer/1.0 (AndroidDevice)"
-        }
       },
       {
         "name": "N Sports",
@@ -1327,7 +1195,7 @@
       {
         "name": "CBS SERIES",
         "uri": "https://jmp2.uk/plu-668c5cb4f01dbe0008dd4082.m3u8",
-         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1dx402Z59SdfLMA5ETxyGb-07WHCYsEE9cOp0XVgZw&s=10"
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1dx402Z59SdfLMA5ETxyGb-07WHCYsEE9cOp0XVgZw&s=10"
       },
       {
         "name": "CINECANAL",
@@ -1697,7 +1565,7 @@
           "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
         }
       },
-        {
+      {
         "name": "SONY AXN",
         "uri": "https://streaming.onnethn.com/AXN_HD/playlist.m3u8",
         "icono": "https://static.wikia.nocookie.net/logopedia/images/d/d2/Sony_AXN_2019.png/revision/latest?cb=20200130030949&path-prefix=es",
@@ -3013,7 +2881,7 @@
         "uri": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8",
         "icono": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png?format=webp&trim=true"
       },
-       {
+      {
         "name": "MTV CLASSIC",
         "uri": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8",
         "icono": "https://images.pluto.tv/channels/66a11a21a79dea0008aa90ca/colorLogoPNG.png?format=webp&trim=true"
