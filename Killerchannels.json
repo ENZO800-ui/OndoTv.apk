@@ -2830,25 +2830,9 @@
         }
       },
       {
-        "name": "STINGRAY Hot Country (1080p)",
-        "uri": "https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8",
-        "icono": "https://i.imgur.com/PZhxyIT.png",
-        "headers": {
-          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-        }
-      },
-      {
         "name": "STINGRAY JUKEBOX OlLDIES",
         "uri": "https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8",
         "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Stingray_Music_logo.svg/960px-Stingray_Music_logo.svg.png",
-        "headers": {
-          "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "STINGRAY NATURESCAPE",
-        "uri": "https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/master.m3u8",
-        "icono": "https://i.imgur.com/882kd90.png",
         "headers": {
           "user-agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Safari/537.36"
         }
@@ -3047,16 +3031,6 @@
         "name": "RETRO MUSIC TELEVISION",
         "uri": "https://stream.mediawork.cz/retrotv/smil:retrotv2.smil/playlist.m3u8",
         "icono": "https://play-lh.googleusercontent.com/1DLP1wx7J-7mecGjQjtec9NVzkNxkG6Yv4LzyUf4ltjnoYCYucAYksREJWa5lwWS3BWc"
-      },
-      {
-        "name": "TV REBEL",
-        "uri": "https://dash2.antik.sk/live/test_rebel/playlist.m3u8",
-        "icono": "https://i.postimg.cc/P5nmttGx/rebel-rock-tv.png",
-        "headers": {
-          "origin": "https://webtv.sk",
-          "referer": "https://webtv.sk/",
-          "user-agent": "AntikTVExoPlayer/1.1.47 (Linux;Android 15) ExoPlayerLib/2.14.2"
-        }
       },
       {
         "name": "VEVO 2K",
