@@ -10,8 +10,8 @@
         "icono": "https://i.ibb.co/CpxTmNvM/vs-sports.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -22,8 +22,8 @@
         "icono": "https://i.ibb.co/3WZtzG3/eventos-py.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -34,8 +34,8 @@
         "icono": "https://i.ibb.co/3WZtzG3/eventos-py.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -303,9 +303,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d079ffa3757e8335611fc48be6ba47ff&key=05059d1cb21b6708a55e9c26fb38e2f3",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -315,9 +315,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=e6eab53cf8ea962b999c59c298596a65&key=10c103ae76f99620d66fa75f2c03302a",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5256/5256WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -327,9 +327,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=deeed0f44c6b45e064f4d5064486e821&key=bf89ceeb93564ddc603ba6afd8c9266a",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5252/5252WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -339,9 +339,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d02981e6faeacef49c90fdb053ab641d&key=645e13624e933841b1ea35cda1b55bd1",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/1132/1132WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -351,9 +351,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=d02981e6faeacef49c90fdb053ab641d&key=645e13624e933841b1ea35cda1b55bd1",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3180/3180WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -363,9 +363,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3899/3899WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -375,9 +375,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=fdac9b45f19959b848f498c8efe15d12&key=c2a6e7acabc370ef792ffacc5e2610a9",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3463/3463WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -387,9 +387,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=e95fe84b9f73e6655fde711d5c896056&key=267a0e514deb984803bec43cc607c4cb",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -399,9 +399,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=88003c992a67f3221dc4502fcf4a8086&key=dade5af67461fdacecb721dbbb500fb1",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -411,9 +411,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=3f2e12c72e1a011be0569fbd9ca486ab&key=1273deabb3c043560fe264dd2b1690f1",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5256/5256WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -423,9 +423,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=4877bd947da661d72eb9cd6c42c0767b&key=d103d5e7c2d80f17e72b13f88071681c",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5256/5256WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -435,9 +435,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=3f2e12c72e1a011be0569fbd9ca486ab&key=1273deabb3c043560fe264dd2b1690f1",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5252/5252WHORIZONTAL.jpg?size=290x163",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -558,8 +558,8 @@
         "icono": "https://static.flow.com.ar/images/673/CH_LOGO/500/500/0/0/53028730071359.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -570,8 +570,8 @@
         "icono": "https://static.flow.com.ar/images/673/CH_LOGO/500/500/0/0/81153935071360.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -696,8 +696,8 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ5Ho-kHmogi_PzgR205SUuIajQW4FAIGSO33cIcIXQ&s=10",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -716,8 +716,8 @@
         "icono": "https://cdn.aptoide.com/imgs/4/2/f/42f9af941ee13c06b9a90420f2accc64_icon.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -727,9 +727,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=37730b00a5f92084c47a8129e84559f3&key=a2e20a45a057ff4e7c0bc2ad49e6f3e5",
         "icono": "https://www.personal.com.ar/content/dam/teco-cms-ecosystem/flow/guia-de-canales/979.png",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -739,9 +739,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=1b0ab680ef94a1842185fa78a830cbd7&key=23129ab5572aeda7607c920655c0dbea",
         "icono": "https://www.personal.com.ar/content/dam/teco-cms-ecosystem/flow/guia-de-canales/2785.png",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -751,9 +751,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=4629bd0ae30c0e72af111fb948fada1c&key=7864154c679e769e7f164ba083c8fad3",
         "icono": "https://www.personal.com.ar/content/dam/teco-cms-ecosystem/flow/guia-de-canales/2366.png",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1200,9 +1200,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=797eb97d11b7ee31e7da456248464879&key=93a54e23d6fb5e7d05420a279923988c",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSTLo0QouNINvoB0ZKEb2Fgggp6yaD1G15MhB5hP3RD5w&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       }
     ]
@@ -1241,9 +1241,9 @@
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=46d4dda63edf221dae86a32c6e1c8fdb&key=40d66cb806ec1fa0f5649d800a43ec44",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkHKJVrKm8SEqKbnqXaU-EJHtAOFtQ5onu6NbnxI5Q-Q&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1253,9 +1253,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/AXN",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmJE8bZ508spUu3P0LRg2uVZskqm9kBPOhYOaxTacqlA&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1265,9 +1265,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/AMC",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJm3n4ZKC5wDBJt-whlLlxYqjNm75uE1xBD5e0yzVyXg&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1277,9 +1277,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/AMC_SERIES",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQu40JLZVE5kphsrjhXNyhk2nB4lSNdC9x0g&s",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1299,9 +1299,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/CINECANAL",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA31IBe3dprSK1d0dWWQrOsiN5IaKZA1z9P0A8HAyXQg&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1316,9 +1316,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/FX",
         "icono": "https://www.univision.com/_next/image?url=https%3A%2F%2Fuvn-brightspot.s3.amazonaws.com%2Fassets%2Fvixes%2Fpictures%2Fpicture-19775-1537813823.jpg&w=1280&q=75",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1328,9 +1328,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/SPEACE",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXU_UFBJv20gzRYIbF_iNSaP4y61pJ2WkyPbtJ9yoYiA&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1340,9 +1340,9 @@
         "drm_license_uri": "https://pqlbatyoaawbhfyldlpw.supabase.co/functions/v1/STAR_CLANNEL",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShGAO--n2E4lo5yhnPZ1c8P0cL8eorNcve_cAqafSC5A&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1352,9 +1352,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TNT",
         "icono": "https://yt3.googleusercontent.com/uT8xSich9ht0OyZRQgrlYRD2J9nP_bi-vU6V3jjLBUxK15Rem0njRvQmPdy-r-tqKUMKbeCSKA=s900-c-k-c0x00ffffff-no-rj",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1364,9 +1364,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TNT_SERIES",
         "icono": "https://pbs.twimg.com/profile_images/837305655262330880/qQPwpyZH_400x400.jpg",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1376,9 +1376,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/GOLDEN",
         "icono": "https://tvnotiblog.com/wp-content/uploads/2010/03/golden-hd.jpg",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1431,9 +1431,9 @@
         "drm_license_uri": "https://pqlbatyoaawbhfyldlpw.supabase.co/functions/v1/CINEMAX",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZfyV8RM-CTfRGf0OdM5dw24T87HkLRlOy3d9pxRXy7Q&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1454,8 +1454,8 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS77f0Q_ImfwZPBaSiis6NSeH_xDPzDpm7YrWCBPmNEMA&s=10",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       }
     ]
@@ -1480,9 +1480,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TNT_NOVELAS",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpFqD4dS3PfKCFzZ_Gws0o1hSvZYya3clDHrDbqK0US3FFgSZL1gnEMWq8&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1566,14 +1566,13 @@
       },
       {
         "name": "TLNOVELAS",
-        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/Telenovelas/SA_Live_dash_enc_wl/Telenovelas.mpd",
+        "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/tzgm3ypc9h/out/v1/df58cea12d064dd5b579f99d55c650b7/cenc.mpd",
         "drm_scheme": "clearkey",
-        "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/TLNovelas",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=957b4d11b52f9bf726f92e2b689a3d05&keyid=a7e1530b2a1173710ecc1a46b7456afc",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcsI451kxrG5LZByrpd1eo1bdpXuD0cD0MZ0Q3V6zWztAnlI1LWburVwgO&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "referer": "https://www.primevideo.com/",
+          "user-agent": "AivAndroidPlayer/2.0 (AndroidDevice)"
         }
       },
       {
@@ -1643,9 +1642,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/SONY_CHANNEL",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYv0oL8jJJQ7gGtoIl6bw-KU93lHsAtE1taIeeChCjew&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1655,9 +1654,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/SONY_MOVIES",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTvr9HihzPXsHaU6ZXntzX7FqEhMqcU5C2SiopnrJ5q1A&s=10",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1735,9 +1734,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBO_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/100/CH_LOGO/320/320/0/0/228799490721.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1747,9 +1746,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBO2_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/101/CH_LOGO/320/320/0/0/36093751072127.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1759,9 +1758,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOFAMILY_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/102/CH_LOGO/320/320/0/0/7354519807335.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1771,9 +1770,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOMUDI_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/107/CH_LOGO/320/320/0/0/61157416071448.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1783,9 +1782,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOPLUS_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/124/CH_LOGO/320/320/0/0/10237380072165.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1795,9 +1794,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOPOP_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/109/CH_LOGO/320/320/0/0/68908128073927.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1807,9 +1806,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOSIGNATURE_AR",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/49/CH_LOGO/320/320/0/0/3657655307500.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1819,9 +1818,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/HBOEXTREME_MX",
         "icono": "https://geo.edge.pontiscloud.com:9002/images/108/CH_LOGO/320/320/0/0/6041444607334.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1831,9 +1830,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/UNIVERSAL_CHANNEL",
         "icono": "https://cdn.futurenew.xyz/images/universalchannel.png",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1843,9 +1842,9 @@
         "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/STUDIO",
         "icono": "https://i.ibb.co/s9JprFc/unnamed-7.jpg",
         "headers": {
-          "Origin": "https://portal.app.flow.com.py",
-          "referer": "https://portal.app.flow.com.py/",
-          "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1911,8 +1910,8 @@
         "icono": "https://i.ibb.co/rx04nzW/cartoonito.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1923,8 +1922,8 @@
         "icono": "https://i.ibb.co/C2PTPBd/cartoon-network.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1935,8 +1934,8 @@
         "icono": "https://i.ibb.co/sQVsMMN/discovery-kids.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1947,8 +1946,8 @@
         "icono": "https://i.ibb.co/vdfh1bd/disney-channel.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1959,8 +1958,8 @@
         "icono": "https://i.ibb.co/KjzPznS/Disney-Jr.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1971,8 +1970,8 @@
         "icono": "https://i.ibb.co/KN9K9xN/nickelodeon.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -1995,8 +1994,8 @@
         "icono": "https://i.ibb.co/CQvYQWW/nick-jr.webp",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2054,8 +2053,8 @@
         "icono": "https://i.ibb.co/8bgMYCy/tooncast.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2066,8 +2065,8 @@
         "icono": "https://i.ibb.co/GcBkPWT/paka-paka.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2078,8 +2077,8 @@
         "icono": "https://i.postimg.cc/xdRwFst1/kidoo.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2090,8 +2089,8 @@
         "icono": "https://www.personal.com.ar/content/dam/teco-cms-ecosystem/flow/guia-de-canales/695.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2110,8 +2109,8 @@
         "icono": "https://images.pluto.tv/channels/5f4d3d06fb60d8000781fce8/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=224&h=124&dpr=2&q=50",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2122,8 +2121,8 @@
         "icono": "https://i.ibb.co/10jGH2z/dreamworks.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2613,9 +2612,9 @@
       },
       {
         "name": "STINGRAY RETRO",
-        "uri": "https://live1-ott.izzigo.tv/8/out/u/dash/STINGRAY-RETRO-HD-H265/default.mpd",
+        "uri": "https://lott-web-opus.cdn.avp.telus.net/232006004121/vxfmt=dp/manifest.mpd?device_profile=dashvmx",
         "drm_scheme": "clearkey",
-        "drm_license_uri": "https://jdrjjuarzngptvngxpvp.supabase.co/functions/v1/STINGRAY_RETRO",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=65405e0962e226a547538944ce3b382c&keyid=11111111111111118111000000000000",
         "icono": "https://gn-images-stb-opus.cdn.avp.telus.net/assets/s104957_ld_h15_aa.png",
         "headers": {
           "origin": "https://www.izzigo.tv",
@@ -2886,8 +2885,8 @@
         "icono": "https://static.flow.com.ar/images/673/CH_LOGO/500/500/0/0/95156350075299.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2898,8 +2897,8 @@
         "icono": "https://i.imgur.com/RO9Dz3X.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -2926,8 +2925,8 @@
         "icono": "https://i.imgur.com/bRH34Rn.png",
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -3476,9 +3475,9 @@
         "uri": "https://edge6-hr.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
         "icono": "",
         "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
-          "Origin": "https://portal.app.flow.com.py",
-          "Referer": "https://portal.app.flow.com.py/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
