@@ -1520,7 +1520,7 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzP0S2SHuRBryss2xWYDnZ1R-XkiqnYTCZPsJVPVG4rg&s=10"
       },
       {
-        "name": "RCNovelas",
+        "name": "RCNOVELAS",
         "uri": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBYOcESKTND71ZxEc0juz5Cx9tzlqlbj3gnzxrEXdfIA&s=10"
       },
@@ -1611,6 +1611,19 @@
         "icono": "https://ipuntotv.com/IMAGES/Cabezales/4625.jpg"
       },
       {
+       "name": "NOVELISIMA",
+       "uri": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=6649",
+       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK2NK70RdoMxl6s4wg5thD5SXlSSGWCLc5t3DCs4FrLQ&s",
+        "headers": {
+          "User-Agent": "Roku/DVP-12.0 (12.0.0.4186-55)"
+        }
+      },
+      {
+       "name": "SOMOS NOVELAS",
+       "uri": "https://amg00375-amg00375c10-fuse-us-3222.playouts.now.amagi.tv/playlist/amg00375-fusemediafast-somosnovelas-fuseus/playlist.m3u8",
+       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRslYW7qqMR9M9RZOcGm9E8d6d0ctIQZ-N8iWkN7eR5zQ&s=10"
+      },
+      {
         "name": "TODO NOVELAS",
         "uri": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
         "icono": "https://yt3.googleusercontent.com/f4ClnogtOTfPmuEMCIMGHDRU8OXZK7J7V448aoGa7ZoLI1WLYqZazZ9pyJoYRwwBfZXMUkHAY3o=s900-c-k-c0x00ffffff-no-rj"
@@ -1676,6 +1689,26 @@
         "name": "SONY NOVELAS",
         "uri": "https://8d4a17fe54c04f04bb010a8d291c7d41.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/LG-mx_SonyOneNovelas/playlist.m3u8",
         "icono": "https://pelisjuanita.com/tv/logos/sony-novelas.png"
+      },
+      {
+        "name": "SONY ONE DRAMON",
+        "uri": "https://17be0da4483e4e42bb3575f6979e1b44.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1184-SONYONEDRAMON-MEX-VIZIO/playlist.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNlHp95TyA7BlKXxbJIF1GglpRLQqaWVm2_CYhmDRkLlaEDElJprM5PvB&s=10"
+      },
+      {
+        "name": "SONY ONE SHARK TANG",
+        "uri": "https://9a299be3e295481e9c17b8a0f8f11d05.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-835-ES-SONYONESHARKTANK-LG_ES/playlist.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNlHp95TyA7BlKXxbJIF1GglpRLQqaWVm2_CYhmDRkLlaEDElJprM5PvB&s=10"
+      },
+      {
+        "name": "SONY ONE ESCAPE PERFECTO",
+        "uri": "https://db16f775e9b2498f90b864f2847cae9e.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1183-SONYONEESCAPEPERFECTOUSH-MEX-VIZIO/playlist.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNlHp95TyA7BlKXxbJIF1GglpRLQqaWVm2_CYhmDRkLlaEDElJprM5PvB&s=10"
+      },
+      {
+        "name": "SONY ONE HITS NOVELAS",
+        "uri": "https://sis-global.prod.samsungtv.plus/v1/tvpprd/sc-6nexyglur844t.m3u8",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBNlHp95TyA7BlKXxbJIF1GglpRLQqaWVm2_CYhmDRkLlaEDElJprM5PvB&s=10"
       },
       {
         "name": "SONY ONE CINEMA",
