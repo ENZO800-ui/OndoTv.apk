@@ -40,37 +40,6 @@
       },
       {
         "name": "EVENTOS TIGO",
-        "uri": "http://45.177.206.26:9000/live/canal17.flv",
-        "type": "hls",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-        "headers": {
-          "Origin": "https://www.tigosports.com.py",
-          "Referer": "https://www.tigosports.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "EVENTOS TIGO 2",
-        "uri": "https://183.giatvcdn.com/ssh101/ssh101/canalpy2027/chunks.m3u8",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-        "headers": {
-          "Origin": "https://www.tigosports.com.py",
-          "Referer": "https://www.tigosports.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "EVENTOS TIGO 3",
-        "uri": "https://183.giatvcdn.com/ssh101/ssh101/senorm3/chunks.m3u8",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
-        "headers": {
-          "Origin": "https://www.tigosports.com.py",
-          "Referer": "https://www.tigosports.com.py/",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
-        }
-      },
-      {
-        "name": "EVENTOS TIGO 4",
         "uri": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
         "headers": {
@@ -80,14 +49,9 @@
         }
       },
       {
-        "name": "EVENTOS PY",
+        "name": "EVENTOS TIGO 2",
         "uri": "https://183.giatvcdn.com/ssh101/ssh101/playtv1/chunks.m3u8",
         "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png"
-      },
-      {
-        "name": "TIGO SPORTS 24/7",
-        "uri": "https://localhost.infiplay.es/hls/evento-540/index.m3u8",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/500px-Tigo_Sports_2025.png"
       }
     ]
   },
@@ -3512,8 +3476,21 @@
         "uri": "https://edge6-hr.cvattv.com.ar/live/c3eds/AmericaTV/SA_Live_hls_fairplay/AmericaTV.m3u8",
         "icono": "",
         "headers": {
-          "X-Flow-Origin": "Android",
-          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36",
+          "Origin": "https://portal.app.flow.com.py",
+          "Referer": "https://portal.app.flow.com.py/"
+        }
+      },
+      {
+        "name": "TNT SPORTS AR",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/TNT_Sports_HD/SA_Live_dash_enc_wl/TNT_Sports_HD.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=9fb56301bc7687baf0b1a61def9a007a&key=947d2294ba67256827e8e97f267e71e0",
+        "icono": "https://cdn.aptoide.com/imgs/4/2/f/42f9af941ee13c06b9a90420f2accc64_icon.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
