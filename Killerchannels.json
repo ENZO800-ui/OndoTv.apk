@@ -278,14 +278,7 @@
       {
         "name": "ESPN PREMIUM",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXmrojjvvtDE6CEn5tfBhPpFO6OEeWT8MeT4mvuhqB71Wq9wsJ_uhllR2c&s=10",
-        "uri": "http://151.245.32.107:8080/ctv/405.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8"
       },
       {
         "name": "ESPN ARG",
