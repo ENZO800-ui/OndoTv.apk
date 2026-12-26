@@ -167,6 +167,14 @@
         "icono": "https://i.ibb.co/ZpPpv9tJ/a24-py.png"
       },
       {
+        "name": "MAS TV",
+        "uri": "http://cdn.tvar.io/get-tw.m3u8?ch=mastvonline",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSApf5v9PPjw-A-YK96rizl55J52lAlVcVTmcT_Z8zp5sllWydFpChbawM&s=10",
+         "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/161.0.0.0 Safari/537.36"
+          }
+      },
+      {
         "name": "EDUCANAL",
         "uri": "https://cloudtv.streaming.com.py/educanalpy/educanalpy/playlist.m3u8",
         "icono": "https://i.imgur.com/857OkFf.png"
