@@ -41,7 +41,7 @@
       {
         "name": "EVENTOS TIGO",
         "uri": "https://d3kzwqwnq1f7tq.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.m3u8",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/500px-Tigo_Sports_2025.png",
         "headers": {
           "Origin": "https://www.tigosports.com.py",
           "Referer": "https://www.tigosports.com.py/",
@@ -49,9 +49,16 @@
         }
       },
       {
-        "name": "EVENTOS TIGO 2",
-        "uri": "https://183.giatvcdn.com/ssh101/ssh101/playtv1/chunks.m3u8",
-        "icono": "https://i.ibb.co/5X20hxjL/KN-copia-4.png"
+        "name": "EVENTOS TIGO",
+        "uri": "https://d2jluxxgx550su.cloudfront.net/out/v1/0fd608d0807c48edb4713da6b80e8c34/index.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=49b2c0e7037042b2aff9f064e0bb3311&key=83849e30adf85440550292693147fbf7",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/Tigo_Sports_2025.png/500px-Tigo_Sports_2025.png",
+        "headers": {
+          "Origin": "https://www.tigosports.com.py",
+          "Referer": "https://www.tigosports.com.py/",
+          "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
+        }
       }
     ]
   },
@@ -640,12 +647,14 @@
       },
       {
         "name": "TYC SPORTS",
-        "uri": "https://ciades.providers.com.ar/TYC/index.mpd?token=mQg3vISq5tC96WoauXiOxGvoN1UD89vM",
+        "uri": "http://edge-mix01-ros.cvattv.com.ar/live/c7eds/TyCSport/SA_Live_dash_enc_wl/TyCSport.mpd",
         "drm_scheme": "clearkey",
-        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=9cd1be2017b886e452443bec4e37e214&keyid=dbe265d99e9a4445a4a47bcac4ddc3d8",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=0b1e6825350fa1bc0032f8f36287e006&keyid=11fc540a4539d18f91cd403a5ed42284",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMQ5Ho-kHmogi_PzgR205SUuIajQW4FAIGSO33cIcIXQ&s=10",
         "headers": {
-          "Referer": "https://app.boldmss.com/"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
@@ -659,6 +668,11 @@
           "X-Flow-Origin": "AndroidTV-OTT",
           "Referer": "https://portal.app.flow.com.ar/"
         }
+      },
+        {
+        "name": "STREAM TYC SPORTS",
+        "uri": "https://killerplay.org/yt/tycsports",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQz_7TZ1DFHV_re_zHJe6oTPSTDo7J-n-Ni4FpLoR64ZA&s=10"
       },
       {
         "name": "TYC SPORTS FAN",
