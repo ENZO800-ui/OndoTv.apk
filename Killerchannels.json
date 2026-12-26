@@ -1186,6 +1186,12 @@
           "X-Flow-Origin": "AndroidTV-OTT",
           "Referer": "https://portal.app.flow.com.ar/"
         }
+      },
+       {
+        "name": "BROMAS GAGS",
+        "uri": "https://jmp2.uk/plu-678029c654f43dad4b5c1ec0.m3u8",
+        "type": "hls",
+        "icono": "https://images.pluto.tv/channels/678029c654f43dad4b5c1ec0/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=25&h=124&dpr=2&q=50"
       }
     ]
   },
