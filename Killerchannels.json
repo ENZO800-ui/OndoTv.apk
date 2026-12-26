@@ -109,18 +109,12 @@
       {
         "name": "SURTV",
         "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1596.m3u8",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sur_TV_Itap%C3%BAa_logo_2022.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
-        }
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sur_TV_Itap%C3%BAa_logo_2022.png"
       },
       {
         "name": "PARAVISIÓN",
         "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
-        "icono": "https://i.ibb.co/FXnvNPk/paravision.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
-        }
+        "icono": "https://i.ibb.co/FXnvNPk/paravision.png"
       },
       {
         "name": "C9N",
@@ -153,10 +147,7 @@
       {
         "name": "ABC TV",
         "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/7.m3u8",
-        "icono": "https://i.ibb.co/dGqjksf/descarga.png",
-        "headers": {
-          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
-        }
+        "icono": "https://i.ibb.co/dGqjksf/descarga.png"
       },
       {
         "name": "AMERICA PY",
