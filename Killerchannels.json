@@ -443,50 +443,26 @@
       {
         "name": "ESPN MX",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/3528/3528WHORIZONTAL.jpg?size=290x163",
-        "uri": "http://151.245.32.107:8080/ctv/401.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "uri": "http://killerplay.org/ctv/401.m3u8",
+        "type": "hls"
       },
       {
         "name": "ESPN 2 MX",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5256/5256WHORIZONTAL.jpg?size=290x163",
-        "uri": "http://151.245.32.107:8080/ctv/378.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "uri": "http://killerplay.org/ctv/378.m3u8",
+        "type": "hls"
       },
       {
         "name": "ESPN 3 MX",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/5252/5252WHORIZONTAL.jpg?size=290x163",
-        "uri": "http://151.245.32.107:8080/ctv/1110.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "uri": "http://killerplay.org/ctv/1110.m3u8",
+        "type": "hls"
       },
       {
         "name": "ESPN 4 MX",
         "icono": "https://clarovideocdn7.clarovideo.net/EPG/REPORTTV/LOGOS/1132/1132WHORIZONTAL.jpg?size=290x163",
-        "uri": "http://151.245.32.107:8080/ctv/404.m3u8",
-        "type": "hls",
-        "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
-        }
+        "uri": "http://killerplay.org/ctv/404.m3u8",
+        "type": "hls"
       },
       {
         "name": "ESPN DEPORTES",
