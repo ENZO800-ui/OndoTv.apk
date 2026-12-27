@@ -1449,11 +1449,77 @@
     ]
   },
   {
+    "name": "🏠 ESTILO DE VIDA",
+    "samples": [
+        {
+        "name": "HOMEFUL",
+        "uri": "https://jmp2.uk/plu-64fb1f6e6625510008c00848.m3u8",
+        "icono": "https://www.homefultv.com/wp-content/uploads/2023/03/Homeful_Logo_MintWhite.png"
+      },
+      {
+        "name": "FOOD NETWORK",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/Food_Network/SA_Live_dash_enc_wl/Food_Network.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=94d3ef068988afbe74787867f3f505c5&key=6264b63a33548f46327ce824127841ba",
+        "icono": "https://yt3.googleusercontent.com/DPJCe_i__rb4VIQE7VHsU1LINYz3hnbscq0nRQdfTcaeIjYUBD-XE74bd4PIDd-MQe0tBwPSxA=s900-c-k-c0x00ffffff-no-rj",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
+        }
+      },
+      {
+        "name": "LIFETIME",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c6eds/Lifetime/SA_Live_dash_enc_wl/Lifetime.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=c0e2d5650551523ee94db5dc1a8a13d4&key=d555f25b35d8f32cf9efab28c24ca1ba",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt3kxp3n7Fk99OTOcGIXEcOZbEvkou7k8UUQ&s",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
+        }
+      },
+      {
+        "name": "TASTEMADE HOME & TRAVEL",
+        "uri": "https://jmp2.uk/plu-68b88712e777774982269ce9.m3u8",
+        "icono": "https://i.imgur.com/xP7Ehn8.png"
+      },
+      {
+        "name": "TASTEMADE FOOD",
+        "uri": "https://jmp2.uk/plu-5f998c1fc54853000797bacd.m3u8",
+        "icono": "https://i.imgur.com/xP7Ehn8.png"
+      },
+      {
+        "name": "ELGOURMET",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c3eds/Gourmet/SA_Live_dash_enc/Gourmet.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=8bde4fca7757c6c9f15a7bada68df2ba&key=89ba78584f7612f0fccc62d26043433e",
+        "icono": "https://cdn.mitvstatic.com/channels/cl_el-gourmet_m.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
+        }
+      },
+      {
+        "name": "ELGOURMET DULCE",
+        "uri": "https://jmp2.uk/plu-6894fc3f66f164e402f4fd14.m3u8",
+        "icono": "https://images.pluto.tv/channels/6894fc3f66f164e402f4fd14/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=25&h=124&dpr=2&q=50"
+      },
+      {
+        "name": "ELGOURMET PLATO DEL DIA",
+        "uri": "https://jmp2.uk/plu-6894febddbd49c964f3b66c8.m3u8",
+        "icono": "https://images.pluto.tv/channels/6894febddbd49c964f3b66c8/thumbnail.jpg?auto=&ixlib=react-9.1.5&w=25&h=124&dpr=2&q=50"
+      }
+    ]
+  },
+  {
     "name": "🎥 NOVELAS",
     "samples": [
       {
         "name": "KANAL D DRAMA",
-        "uri": "https://amg01602-amg01602c2-canelatv-international-5561.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-themavivekanalddrama-canelatvinternational/playlist.m3u8?worldtv6?rights_holder_id=vive-kanal-d-drama&ic=IAB1-7&content_livestream=1&app_bundle=canela.tv&app_name=CanelaTV&app_store_url=NA&dnt=0&did=0e5adb91-3380-43f4-afa6-574df288f505&url=https://www.canela.tv/player/channel/vive-kanal-d-drama&us_privacy=null_us_privacy&coppa=0&ifa_type=NA&lmt=NA&device_language=es",
+        "uri": "https://amg01602-amg01602c2-canelatv-international-5561.playouts.now.amagi.tv/playlist/amg01602-themahqfrancefast-themavivekanalddrama-canelatvinternational/playlist.m3u8?rights_holder_id=vive-kanal-d-drama&ic=IAB1-7&content_livestream=1&app_bundle=canela.tv&app_name=CanelaTV&app_store_url=NA&dnt=0&did=0e5adb91-3380-43f4-afa6-574df288f505&url=https://www.canela.tv/player/channel/vive-kanal-d-drama&us_privacy=null_us_privacy&coppa=0&ifa_type=NA&lmt=NA&device_language=es",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdJP7rFux_O-hmEwJsbXVgECuKRTGqQw7m2NCXGR_67B5TBZx_m2KsIpwC&s=10"
       },
       {
