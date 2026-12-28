@@ -115,13 +115,27 @@
       },
       {
         "name": "SURTV",
-        "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1596.m3u8",
-        "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sur_TV_Itap%C3%BAa_logo_2022.png"
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c4eds/SUR_TV_C4/SA_Live_dash_enc_wl/SUR_TV_C4.mpd",
+        "icono": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sur_TV_Itap%C3%BAa_logo_2022.png",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=64b5c35275f4288e2a05f7702dcb036b&key=ded6887ccad57ea7ff9949d0c6f4ac1b",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
+        }
       },
       {
         "name": "PARAVISIÓN",
-        "uri": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/120.m3u8",
-        "icono": "https://i.ibb.co/FXnvNPk/paravision.png"
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c4eds/PARAVISION_C4/SA_Live_dash_enc_wl/PARAVISION_C4.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=4fdbca11ea240ddc493071e4430fb2e6&key=6de8a4ca5944b557aebb32e1ba5f069a",
+        "icono": "https://i.ibb.co/FXnvNPk/paravision.png",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
+        }
       },
       {
         "name": "C9N",
