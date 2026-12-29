@@ -4,8 +4,15 @@
     "samples": [
       {
         "name": "VS SPORTS",
-        "encrypted": "lplgg8l0WSw9jZad6vib9KiDTKFYUq8Y+c5qaxiAWi3km2dtSaL9YclDdUrBfl2aPSFEJDdtnxrPDzfuaGE05FhP0Z4O0gpWZN+0bmDlYBRBFQ5JGdMW8ve6P5zBdCFYr89kcjIlZ69EJflsu8GMAt7G9+KwXid9KtUSfMFRFpcTztVfAvS2f+LqjX2MuKRnwAQMsXWv5KMZGLydUr7u1cdYC4ofZpn4qateENnjKxDRVt1hdFQ1/CXpugDpi2oEKvsfmpGk+wxwgR+7Jg9Jqwc3nWQ5soYAFtbyoVGC0c9eIr9jU7UEUKLCVOsLpZZkSwnZv20ahoMeViHFTqk5F6ag22/SG8ya3kuY4mL5mDmiPV9w/aMY1kBSaZtInih9XvtLnIYpAZGPVy2aRM2xmUP7tKzAUMaBBEp7IqmbRC/Q4Vu7ZzdeX1rqCmxkd5PiV3kNc5Q2MBTevJno5XcVdeQ6nUkI/zRfxxjO8wOJzI8fQe7LeopUZJFvDssJBxVBfS1/luqWJ+eEVDVpgr5oEO6s1D+nppHOSpD50s2HlSqLqh6jgDe4D06NlI7gJ+eiPX7ei/6I3AtGNNWv1fBxR4gXn0XVrAhJ+an6c1x4OVoyjw6gLxRWwH8K20isqiVh74DueGBc+Gr6oBUUhLcqAANMl8BbprBw+pIj0M8XKRYl6sOoF/cxsX8PY0D/F2H1SNpe8Ge1gXPt7JtWOrQJbY+vr7YTBjhuIYGrAIZF2Eu1KigB4xbNA==",
-        "icono": "https://i.ibb.co/CpxTmNvM/vs-sports.png"
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/GEN__CAM1/SA_Live_dash_enc/GEN__CAM1.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=a2624484ee4d8c41bac4d41eee323773&key=b58f5c587f8ba08e1132243b139ba4d4",
+        "icono": "https://i.ibb.co/CpxTmNvM/vs-sports.png",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+            "X-Flow-Origin": "AndroidTV-OTT",
+            "Referer": "https://portal.app.flow.com.ar/"
+          }
       },
       {
         "name": "EVENTOS",
