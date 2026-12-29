@@ -52,7 +52,7 @@
           "Referer": "https://www.tigosports.com.py/",
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
         }
-      }
+      },
       {
         "name": "EVENTOS COP",
         "uri": "https://killerplay.org/yt/coptvpy",
@@ -890,8 +890,30 @@
         "name": "CAZETV",
         "uri": "https://a12aivottepl-a.akamaihd.net/gru-nitro/live/dash/enc/3ynrpdanq2/out/v1/81fd4c26584044d2b1a1cc5b32fa9af0/cenc.mpd",
         "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=34475edab991ad5e92548aebd710410a&key=501b209cccd323ac00bf5ac15b406cb4",
-        "icono": "https://upload.wikimedia.org/wikipedia/en/thumb/6/64/Caz%C3%A9TV_logo.svg/1280px-Caz%C3%A9TV_logo.svg.png",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSimNawhAYqfBSwwv_YE92pNDj29swDtV5uJ3vjjuqSmw&s",
         "drm_scheme": "clearkey"
+      },
+      {
+       "name": " CAZETV 2",
+       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/vzeco5ty0v/out/v1/44c6b8f31a2544e3b2a9bb41ed5e241e/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+       "drm_scheme": "clearkey",
+       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=c0c504a2ed2e70b879a650b8770a38c6&keyid=ac7abaa9c9481aacfbdac64fc3ec3312",
+       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNVAI0gp56NtLm58lBRpRgSIXANJTjPXfQSuwGoyQLsg&s=10",
+        "headers": {
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/2.0 (AndroidDevice)"
+        }
+       },
+      {
+       "name": " CAZETV 3",
+       "uri": "https://netskrt.live.pv-cdn.net/OTTB/lhr-nitro/live/clients/dash/enc/ui54qo0g6h/out/v1/620e1448188d4bbe9a28d0dd52f45bb7/cenc.mpd?amznDtid=AOAGZA014O5RE&encoding=segmentBase",
+       "drm_scheme": "clearkey",
+       "drm_license_url": "https://oikoapp.xyz/owner/results.php?key=516c3b471fce48a5b7a2e5ee7dd505f2&keyid=ba6aca5a550163c38d06646bb50f04e7",
+       "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScwgsnDXvCCIueRtgUqrZ28xOM2edI-Ku_FFfhQZJJ3g&s=10",
+        "headers": {
+          "Referer": "https://www.primevideo.com/",
+          "User-Agent": "AivAndroidPlayer/2.0 (AndroidDevice)"
+        }
       },
       {
         "name": "BAND",
@@ -906,6 +928,42 @@
         "name": "BAND SPORTS",
         "uri": "http://170.83.16.50/BAND_SPORTS/index.m3u8",
         "icono": "https://i.ibb.co/WWrRh4X/Band-Sports.png"
+      },
+      {
+       "name": "X Sports",
+       "uri": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/bd3a464ef79742bc9a6e0266c0ceb668/playlist.m3u8",
+       "icono": "https://i.postimg.cc/8P9QK5mB/xsports-branco-3.png",
+       "headers": {
+         "referer": "https://streamrdc.xyz/",
+         "user-agent": "2.19.4 (Linux;Android 16) ExoPlayerLib/2.18.4"
+        }
+      },
+      {
+       "name": "SPORTYNET",
+       "uri": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/fe87ffbfed544016861c529f5324cfb4/playlist.m3u8",
+       "icono": "https://i.postimg.cc/P5Ggzfns/Sporty-Net.png",
+       "headers": {
+         "referer": "https://streamrdc.xyz/",
+         "user-agent": "2.19.4 (Linux;Android 16) ExoPlayerLib/2.18.4"
+        }
+      },
+      {
+       "name": "CANAL GOAT",
+       "uri": "https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/12b1b2de9b3b40389cdb65c61e899848/playlist.m3u8",
+       "icono": "https://i.postimg.cc/8P9QK5mB/xsports-branco-3.png",
+       "headers": {
+         "referer": "https://streamrdc.xyz/",
+         "user-agent": "2.19.4 (Linux;Android 16) ExoPlayerLib/2.18.4"
+        }
+      },
+      {
+       "name": "GRANDE PREMIO",
+       "uri": "https://ed9e7add.wurl.com/master/319dc4325e352117ff2ba16d22f2fb8968990c39/TEctYnJfR1BUVl9ITFM/master.m3u8",
+       "icono": "https://i.postimg.cc/8P9QK5mB/xsports-branco-3.png",
+       "headers": {
+         "referer": "https://streamrdc.xyz/",
+         "user-agent": "2.19.4 (Linux;Android 16) ExoPlayerLib/2.18.4"
+        }
       },
       {
         "name": "PLUTO ESPORTE",
