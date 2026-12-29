@@ -53,6 +53,11 @@
           "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36"
         }
       }
+      {
+        "name": "EVENTOS COP",
+        "uri": "https://killerplay.org/yt/coptvpy",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDIHPI48t5XWiarDvUsWn4vTz1J5kOlFxJQ6EXRZElHQ&s=10"
+      }
     ]
   },
   {
@@ -70,6 +75,11 @@
         "name": "TELEFUTURO",
         "uri": "https://www.desdepylabs.com/External/tvaccion/telefuturo",
         "icono": "https://i.imgur.com/6lVrFvb.png"
+      },
+      {
+        "name": "TF STREAM",
+        "uri": "https://killerplay.org/yt/TelefuturoPY",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS83yJeiy8-FSxGD3hI1VlWinUeATh9EODeWlhw-SM36TTx5cz3uJIhaLQW&s=10"
       },
       {
         "name": "MONUMENTAL TV",
