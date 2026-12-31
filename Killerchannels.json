@@ -1280,26 +1280,37 @@
     "samples": [
       {
         "name": "A3CINE",
-        "uri": "http://151.245.32.107:8080/ctv/14.m3u8",
-        "type": "hls",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/A3_Cine/SA_Live_dash_enc_C/A3_Cine.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=5fd23d78b94f5dd7a5020547bf1673d3&key=29e4d16d200d4aca5437d144b8538e92",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeTmpXRhkKK7NV50d-wuXfsd2FBSX-Pk03j2KWl2dQxcV3boU6F2jGKig&s=10",
         "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
         "name": "A3SERIES",
-        "uri": "http://151.245.32.107:8080/ctv/17.m3u8",
-        "type": "hls",
+        "uri": "https://cache2.zapitv.com/live/eds_c2/atreseries_hd/dash_live_ez/atreseries_hd.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?key=5965dab8679d9e6531166fa2883c3fd6&keyid=76322e6a6b954d549c289429922c867a",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6se8BPE13voi-AkAUo3wKlEpD-J6seEx_fcvo_9ZZ3A&s",
         "headers": {
-          "X-App": "ps",
-          "X-Version": "10/1.0.9",
-          "X-Did": "3db485a932e81c10",
-          "User-Agent": "Magma Player/10"
+          "User-Agent": "AivAndroidPlayer/2.0 (AndroidDevice) Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "Referer": "https://www.primevideo.com/"
+        }
+      },
+      {
+        "name": "A3SERIES HD",
+        "uri": "https://edge-mix01-ros.cvattv.com.ar/live/c7eds/A3_Series/SA_Live_dash_enc_C/A3_Series.mpd",
+        "drm_scheme": "clearkey",
+        "drm_license_uri": "https://oikoapp.xyz/owner/results.php?keyid=6aa5288008ab3b1c01ccb2fc55bdd151&key=0be049527ccbc5bfadc42f7845a5d35e",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ6se8BPE13voi-AkAUo3wKlEpD-J6seEx_fcvo_9ZZ3A&s",
+        "headers": {
+          "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37",
+          "X-Flow-Origin": "AndroidTV-OTT",
+          "Referer": "https://portal.app.flow.com.ar/"
         }
       },
       {
