@@ -1118,6 +1118,11 @@
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPn7Ua9b2Ve9qD8y9ozeRa32CcR79tFBHIRqTvgdnRmA&s=10"
       },
       {
+        "name": "STREAM TELEFE",
+        "uri": "https://killerplay.org/yt/Telefe",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQoLKPzYA6WDo_KYBY9PoBfIF2_ZVMZJulmzLuMdHfqrg&s=10"
+      },
+      {
         "name": "TELEFE NOTICIAS",
         "uri": "https://killerplay.org/yt/Telefenoticias",
         "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStkhb72cyKKLX8LhV6frKS9m1q6EPBQUpE93pXOOZz4lA06y829KHlMqK3gLidhXDmO2IdHIP7Udh2Cem2KfGc6vWy7kTXBJYRHJICEdk&s=10"
@@ -1129,6 +1134,41 @@
         "headers": {
           "User-Agent": "Mozilla/5.0 (Windows NT 11.O; Win64; x64) AppleWebKit/537.36 (KHTML, like Geck0) Chrome/102.0.0.0 Safari/537.37"
         }
+      },
+      {
+        "name": "AMERICA",
+        "uri": "https://killerplay.org/yt/americaenvivo",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRsFtejA7AA-qvELD_V-YdbXlqEPmP8hQhmL5utwxrgrA&s=10"
+      },
+      {
+        "name": "A24",
+        "uri": "https://killerplay.org/yt/A24com",
+        "icono": "https://www.a24.com/css-custom/296/images/ogimage_296.png"
+      },
+      {
+        "name": "C5N",
+        "uri": "https://killerplay.org/yt/c5n",
+        "icono": "https://play-lh.googleusercontent.com/D6sItkIFTpq5Y8qN3XfEJDIxhImSnjRdfPPPJ40COjAcvSSiwwQI_YLvr3AL4qUhBwTwwR27OKt6FlTqh7mboQ=w240-h480-rw"
+      },
+      {
+        "name": "CRONICA",
+        "uri": "https://killerplay.org/yt/cronicatv",
+        "icono": "https://play-lh.googleusercontent.com/34lXLvFU5YrF5HH-HxUvJOFMKtGJYxk6HHgMYL3OIKikCwhDrd7IG9797oasGmL2tKBcrSb4Jl7lqoKnXK8_7eg"
+      },
+      {
+        "name": "LN+",
+        "uri": "https://killerplay.org/yt/lanacion",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2A6DchDh1IBQFBw-_NXubnbOUyEdW4grIBntgk6aSDw&s=10"
+      },
+      {
+        "name": "26",
+        "uri": "https://killerplay.org/yt/canal26",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaqJtxMzFg_3c1BrKoPt2rJ5S80U1jrDWmJoc9LugRww&s=10"
+      },
+      {
+        "name": "SKY NEWS",
+        "uri": "https://killerplay.org/yt/SkyNews",
+        "icono": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTbYVOLCcgQ1N9TtwpL33yp7Reo2pAyiiOysOgpdLHHO0HVl-ItWZ3WAyE&s=10"
       },
       {
         "name": "FRANCE 24",
